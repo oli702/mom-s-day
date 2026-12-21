@@ -1,0 +1,15 @@
+PAGE D'ANNIVERSAIRE - MODE D'EMPLOI
+
+1. Double-cliquez sur index.html pour ouvrir la page.
+2. Tout s'affiche immédiatement : le nom, le message, le portrait et les photos.
+3. Cliquez sur "Célébrer maman" pour lancer les confettis.
+4. Pour changer les images, remplacez les fichiers suivants :
+   - photos/sawadogo-description.jpg pour le portrait principal
+   - photos/photo1.jpg
+   - photos/photo2.jpg
+   - photos/photo3.jpg
+5. Pour changer les couleurs, modifiez le bloc ":root" au début de style.css.
+6. Pour partager la page, déposez le dossier sur https://app.netlify.com/drop
+   ou utilisez GitHub Pages.
+
+Après chaque modification, enregistrez les fichiers et rechargez la page.
