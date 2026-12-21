@@ -10,6 +10,30 @@
 
 * { box-sizing: border-box; }
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body,
+.birthday-card,
+.hero,
+.portrait-section,
+.message-section,
+.memories {
+  min-width: 0;
+}
+
+h1,
+p,
+blockquote,
+figcaption,
+footer,
+button {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
 body {
   margin: 0;
   min-height: 100svh;
@@ -259,13 +283,36 @@ footer {
 @media (max-width: 700px) {
   body { padding: 0; }
   .birthday-card { border: 0; border-radius: 0; }
-  .hero { padding: 44px 18px 38px; }
+  .hero { padding: 38px 16px 34px; }
+  .occasion { font-size: 11px; }
+  .hero h1 { font-size: clamp(36px, 12vw, 48px); line-height: 1.12; }
+  .hero-text { margin: 14px auto 20px; font-size: 16px; line-height: 1.55; }
+  .celebration-button { min-height: 50px; max-width: 100%; padding: 12px 18px; }
   .flower { display: none; }
-  .portrait-section { padding-top: 28px; }
+  .portrait-section { display: block; padding: 28px 16px 22px; }
   .portrait-frame { width: min(420px, 94%); }
   .portrait-frame img { height: 62vw; min-height: 280px; }
+  .portrait-caption { bottom: 18px; font-size: 12px; padding: 8px 12px; }
+  .portrait-poem { padding: 0 4px; font-size: 18px; line-height: 1.55; }
+  .portrait-poem br { display: none; }
   .message-section { padding: 32px 18px 36px; }
+  .section-label { line-height: 1.5; }
+  blockquote { font-size: 23px; line-height: 1.45; }
+  .thank-you-poem { font-size: 16px; line-height: 1.65; }
+  .thank-you-poem p { margin: 8px 0; }
+  .birthday-wish { font-size: 16px; line-height: 1.65; }
   .photo-grid { grid-template-columns: 1fr; }
-  .photo-grid figure { height: 320px; }
-  footer { flex-direction: column; gap: 4px; }
+  .photo-grid figure { height: auto; }
+  .photo-grid img { height: 310px; }
+  .photo-grid figcaption { min-height: 0; padding: 14px 16px 18px; font-size: 16px; }
+  footer { min-height: 92px; flex-direction: column; gap: 4px; font-size: 20px; }
+}
+
+@media (max-width: 380px) {
+  .hero h1 { font-size: 34px; }
+  .hero-text { font-size: 15px; }
+  blockquote { font-size: 21px; }
+  .portrait-frame { width: 96%; }
+  .portrait-frame img { height: 68vw; min-height: 250px; }
+  .photo-grid img { height: 280px; }
 }
